@@ -1,8 +1,12 @@
 # AuctionHouse Plugin
 
+<div align="center">
+
 [![Platform](https://img.shields.io/badge/Platform-Paper%20%2F%20Purpur%201.21%2B-blue.svg)](https://papermc.io)
 [![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://www.oracle.com/java/)
 [![License](https://img.shields.io/badge/License-Non--Commercial-red.svg)](LICENSE)
+
+</div>
 
 **egade-ah** is a high-performance, standalone, and crash-resilient **Auction House & Market** plugin engineered for **Minecraft Paper 1.21+ (Java 21)**. It features an isolated SQLite escrow database, multi-page 6-row inventory GUIs, rich Unicode RPG typography, instant auto-navigation UX, compact number formatting, and interactive chat tags.
 
