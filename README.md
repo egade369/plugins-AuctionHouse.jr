@@ -8,6 +8,16 @@
 
 ---
 
+<img width="693" height="508" alt="image" src="https://github.com/user-attachments/assets/65dc1772-3e06-47c6-81f5-185bb48f570b" />
+<img width="936" height="505" alt="image" src="https://github.com/user-attachments/assets/3104cbba-c465-42e8-afe3-044df8c45427" />
+<img width="728" height="332" alt="image" src="https://github.com/user-attachments/assets/71db4b8d-9b8a-4099-bbb8-5d880fe824ec" />
+<img width="692" height="507" alt="image" src="https://github.com/user-attachments/assets/11746e64-3162-4a11-8d7e-6542d2b220ca" />
+<img width="893" height="347" alt="image" src="https://github.com/user-attachments/assets/a857c0c2-488f-4d4e-a31b-a447daf5b169" />
+<img width="820" height="501" alt="image" src="https://github.com/user-attachments/assets/a83d04c9-6f8f-4da3-ad3f-c455757d4897" />
+<img width="834" height="498" alt="image" src="https://github.com/user-attachments/assets/0712bdf9-fe82-43f0-94c4-ec8182377fc0" />
+<img width="1310" height="284" alt="image" src="https://github.com/user-attachments/assets/4c2894ef-4093-4c06-a228-7da217bef047" />
+
+
 ##  Features
 
 -  **Unicode RPG Typography**: Elegant and balanced item tooltips with custom icons (`✦`, `⛃`, `⏳`, `#`), bold white seller names (`&f&l`), and light blue time indicators (`&b&l`).
