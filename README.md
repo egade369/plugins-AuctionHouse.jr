@@ -1,4 +1,4 @@
-# 🏛️ egade-ah — Advanced Auction House Plugin
+# AuctionHouse Plugin
 
 [![Platform](https://img.shields.io/badge/Platform-Paper%20%2F%20Purpur%201.21%2B-blue.svg)](https://papermc.io)
 [![Java](https://img.shields.io/badge/Java-21-orange.svg)](https://www.oracle.com/java/)
@@ -8,34 +8,34 @@
 
 ---
 
-## ✨ Features
+##  Features
 
-- 💎 **Unicode RPG Typography**: Elegant and balanced item tooltips with custom icons (`✦`, `⛃`, `⏳`, `#`), bold white seller names (`&f&l`), and light blue time indicators (`&b&l`).
-- ⚡ **Auto-Navigation UX**: Canceling or buying items automatically opens the personal **Collection Box**, allowing players to claim their items in 1 click without navigating back and forth.
-- 💰 **Smart Compact Numbers**:
+-  **Unicode RPG Typography**: Elegant and balanced item tooltips with custom icons (`✦`, `⛃`, `⏳`, `#`), bold white seller names (`&f&l`), and light blue time indicators (`&b&l`).
+-  **Auto-Navigation UX**: Canceling or buying items automatically opens the personal **Collection Box**, allowing players to claim their items in 1 click without navigating back and forth.
+-  **Smart Compact Numbers**:
   - Automatically formats large numbers into compact suffixes: `$100K`, `$1.5M`, `$20M`, `$1B` (Max limit: `$1,000,000,000`).
   - Supports entering human suffixes in commands: `/ah sell 500`, `/ah sell 10k`, `/ah sell 1.5m`, `/ah sell 1b`.
-- 📦 **Personal Delivery & Collection Box**:
+-  **Personal Delivery & Collection Box**:
   - Automatically holds purchased items, canceled listings, and expired items.
-  - Features a **📥 Claim All Items** button to retrieve all pending items in one click.
-- ⚖ **Sequential Sort Cycler**: Cycle sorting modes with Left-Click (next) or Right-Click (previous):
+  - Features a ** Claim All Items** button to retrieve all pending items in one click.
+-  **Sequential Sort Cycler**: Cycle sorting modes with Left-Click (next) or Right-Click (previous):
   1. `Lowest Price`
   2. `Highest Price`
   3. `Newest`
   4. `Oldest`
-- 🔍 **Real-time Keyword Filter**: Search listings by item name or seller name with instant filtering.
-- 💬 **Interactive Chat Tag `[ah]`**:
+-  **Real-time Keyword Filter**: Search listings by item name or seller name with instant filtering.
+-  **Interactive Chat Tag `[ah]`**:
   - Typing `[ah]`, `[Ah]`, or `[AH]` in public chat generates an interactive MiniMessage button `[ 🛒 AH ]`.
   - When clicked by any player, it automatically opens the market filtered directly to that seller's items.
-- 🔒 **Zero-Exploit Escrow & Anti-Dupe Engine**:
+-  **Zero-Exploit Escrow & Anti-Dupe Engine**:
   - 0.25-second debounce protection on all GUI slots to prevent rapid double-click race conditions.
   - Native SQLite atomic transactions ensure no items or money are ever lost during server crashes or reboots.
   - Full Bukkit byte serialization preserves 100% of NBT metadata (Enchantments, CustomModelData, Armor Trims, Potion Effects, Shulker Box contents).
-- 🕒 **Background Expiration Worker**: Automatically cleans up listings older than 2 days (configurable) and migrates them safely into the seller's Collection Box.
+-  **Background Expiration Worker**: Automatically cleans up listings older than 2 days (configurable) and migrates them safely into the seller's Collection Box.
 
 ---
 
-## 📋 Requirements
+##  Requirements
 
 | Requirement | Supported Version |
 |---|---|
@@ -46,7 +46,7 @@
 
 ---
 
-## 📥 Installation & Included Dependencies
+##  Installation & Included Dependencies
 
 สำหรับความสะดวกในการนำไปใช้งานและแจกจ่าย ในโฟลเดอร์ [`dependencies/`](dependencies/) ได้รวบรวมไฟล์ปลั๊กอินจำเป็นที่ต้องใช้ร่วมกันไว้ให้ครบแล้ว:
 
@@ -57,14 +57,14 @@
 | `Essentials-26.2-146.jar` | ปลั๊กอินระบบเศรษฐกิจและเงิน (Economy Provider) |
 | `PlaceholderAPI-2.12.3.jar` | ปลั๊กอินรองรับ Placeholder ข้อความต่างๆ |
 
-### 🚀 ขั้นตอนการติดตั้ง:
+###  ขั้นตอนการติดตั้ง:
 1. ก๊อปปี้ไฟล์ `egade-ah-1.0.0.jar` และไฟล์ทั้งหมดในโฟลเดอร์ `dependencies/` ไปวางในโฟลเดอร์ `plugins/` ของเซิร์ฟเวอร์
 2. รีสตาร์ทเซิร์ฟเวอร์ (Restart Server)
 3. ปลั๊กอินจะสร้างโฟลเดอร์ `plugins/EgadeAH/` พร้อมใช้งานทันที
 
 ---
 
-## 🎮 Commands & Permissions
+##  Commands & Permissions
 
 ### Player Commands
 
@@ -96,16 +96,16 @@
 
 ---
 
-## 🖥️ GUI Overview
+##  GUI Overview
 
 ### 1. Main Market Menu (`/ah`)
 - **Slots 0–44**: 45 items displayed per page.
-- **Slot 45**: ◀ Previous Page.
-- **Slot 46**: 🔍 Search & Filter (Left-Click to search, Right-Click to clear).
-- **Slot 47**: ⚖ Sort Switcher (Left-Click next mode, Right-Click prev mode).
-- **Slot 49**: 📦 Collection Box (Shows count of claimable items).
-- **Slot 51**: ⟳ Refresh Market.
-- **Slot 53**: Next Page ▶.
+- **Slot 45**:  Previous Page.
+- **Slot 46**:  Search & Filter (Left-Click to search, Right-Click to clear).
+- **Slot 47**:  Sort Switcher (Left-Click next mode, Right-Click prev mode).
+- **Slot 49**:  Collection Box (Shows count of claimable items).
+- **Slot 51**:  Refresh Market.
+- **Slot 53**: Next Page .
 
 ### 2. Confirm Purchase Menu
 - **Slot 11**: `✔ CONFIRM PURCHASE` (Green concrete).
@@ -114,9 +114,9 @@
 
 ### 3. Collection Box (`/ah claim`)
 - **Slots 0–44**: Items ready to be claimed (Purchases, Cancellations, Expirations).
-- **Slot 47**: 📖 Active Listings shortcut (`/ah list`).
-- **Slot 49**: ◀ Back to Auction House.
-- **Slot 51**: 📥 Claim All Items.
+- **Slot 47**:  Active Listings shortcut (`/ah list`).
+- **Slot 49**:  Back to Auction House.
+- **Slot 51**:  Claim All Items.
 
 ---
 
@@ -167,7 +167,7 @@ messages:
 
 ---
 
-## 🛠️ Building from Source
+##  Building from Source
 
 ### Using Maven:
 ```bash
